@@ -19,5 +19,5 @@
 ### 🔧 Pasos de instalación
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/tu-usuario/EventPlanner-Repo.git
+git clone https://github.com/Alaetarghi/EventPlanner-Repo.git
 cd EventPlanner
